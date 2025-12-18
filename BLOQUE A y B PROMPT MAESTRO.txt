@@ -1,0 +1,196 @@
+BLOQUE A PROMPT MAESTRO
+
+PROMPT PARA EL AGENTE IA (FASE 3 y 4)
+
+Actualiza el proyecto existente implementando la Fase 3 (Fortalecimiento Profesional) y la Fase 4 (SEO y Confianza) tal como se describe a continuación.
+
+⚠️ REGLAS IMPORTANTES:
+
+NO modifique la arquitectura existente.
+NO refactorice la lógica del backend a menos que sea necesario.
+Solo añada nuevas páginas, componentes, metadatos y contenido.
+Todo el contenido debe estar en INGLÉS (EE. UU.).
+Considere esto como una plataforma real de afiliados financieros, no como una demostración.
+
+FASE 3 — ENDURECIMIENTO PROFESIONAL (PROFESSIONAL HARDENING)
+1. Cree las siguientes páginas obligatorias utilizando App Router:
+
+/about
+
+/privacy-policy
+
+/terms-of-service
+
+/disclaimer
+
+/contact
+
+Cada página debe:
+
+Ser optimizada para SEO
+Usar tipografía limpia
+Ser accesible desde el pie de página
+Contener un lenguaje profesional y legalmente seguro
+
+2. Requisitos de Confianza y Cumplimiento
+
+Añada los siguientes elementos globalmente:
+
+Información en el pie de página:
+
+“We may earn a commission when you click on affiliate links at no additional cost to you.”
+
+Financial risk disclaimer visible on:
+
+Product pages
+
+Comparison pages
+
+Author attribution for articles:
+
+“Editorial Team – Financial Research”
+
+Last updated date on legal pages
+
+
+3. Mejora del seguimiento
+
+Amplíe el seguimiento de clics de afiliados existente para almacenar también:
+
+User agent
+
+Referrer
+
+Timestamp
+
+IP addresses must be anonymized or partially stored.
+
+FASE 4 — SEO Y VISIBILIDAD
+4. Mejoras técnicas de SEO
+
+Implementar:
+
+sitemap.xml
+
+robots.txt
+
+Canonical URLs
+
+Meta tags (title, description)
+
+OpenGraph and Twitter cards
+
+5. Datos estructurados (JSON-LD)
+
+Inyectar datos estructurados con Schema.org para:
+
+Organization
+
+Product
+
+Review
+
+FAQ
+
+Use dynamic data where applicable.
+
+6. Optimización de la intención del contenido
+
+Asegúrese de que todas las páginas de productos y comparativas destaquen:
+
+Safety
+
+Trust
+
+Ease of use
+
+Regulatory compliance
+
+Avoid exaggerated claims. Maintain a neutral, informative tone.
+
+Proceed with implementation and keep all changes additive.
+
+
+BLOQUE B — CONTENIDO LEGAL
+
+Este bloque es contenido puro, el agente debe insertarlo tal cual en las páginas correspondientes:
+
+📄 ABOUT US
+
+Title: About Us
+
+Content:
+
+We are an independent, content-driven platform dedicated to helping users compare and understand financial tools and digital services.
+
+Our goal is to provide clear, unbiased, and research-based information so users can make informed decisions when choosing financial products such as exchanges, payment platforms, and digital wallets.
+
+We do not offer financial advice. All information published on this website is for educational and informational purposes only.
+
+Some links on this site are affiliate links. This means we may earn a commission if you choose to sign up through those links, at no additional cost to you.
+
+Our editorial process focuses on transparency, accuracy, and user trust.
+
+📄 PRIVACY POLICY
+
+Title: Privacy Policy
+
+Content:
+
+Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your information.
+
+We may collect limited technical data such as browser type, device information, and anonymized usage data to improve site performance and user experience.
+
+We do not sell, rent, or share personal information with third parties for marketing purposes.
+
+Affiliate tracking may use cookies or similar technologies to attribute commissions correctly. These technologies do not collect personally identifiable information.
+
+By using this website, you consent to this Privacy Policy.
+
+Last updated: [AUTO-GENERATED DATE]
+
+📄 TERMS OF SERVICE
+
+Title: Terms of Service
+
+Content:
+
+By accessing this website, you agree to be bound by these Terms of Service.
+
+All content is provided “as is” without warranties of any kind. We make no guarantees regarding the accuracy or completeness of the information.
+
+Users are responsible for conducting their own research before engaging with any financial product.
+
+We reserve the right to update or modify these terms at any time without prior notice.
+
+Continued use of the website constitutes acceptance of the updated terms.
+
+Last updated: [AUTO-GENERATED DATE]
+
+📄 DISCLAIMER
+
+Title: Financial Disclaimer
+
+Content:
+
+This website does not provide financial, investment, or legal advice.
+
+Any references to financial products or services are for informational purposes only and should not be considered recommendations.
+
+Digital assets and financial platforms involve risk. You should carefully evaluate your personal situation and consult with qualified professionals if necessary.
+
+We may earn commissions through affiliate partnerships, but this does not influence our editorial content.
+
+Use of this website is at your own risk.
+
+📄 CONTACT
+
+Title: Contact Us
+
+Content:
+
+If you have questions, feedback, or partnership inquiries, you can reach us at:
+
+Email: contact@[your-domain].com
+
+We aim to respond to all legitimate inquiries within a reasonable timeframe.

@@ -1,0 +1,30 @@
+# --- Global ---
+.git
+.DS_Store
+Thumbs.db
+*.log
+*.sqlite
+*.db
+
+# --- Frontend (Node.js/Next.js) ---
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+frontend/.vercel/
+
+# --- Backend (Python/FastAPI) ---
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/.pytest_cache/
+backend/site-packages/
+
+# --- Tools/IDE ---
+.vscode/
+.idea/
+PROYECTO_COMPLETO.txt

@@ -1,0 +1,176 @@
+PROMPT MAESTRO PARA EL AGENTE IA
+(COPIAR Y PEGAR TAL CUAL)
+
+OBJETIVO GENERAL
+Construir una web app de afiliados financieros enfocada en finanzas personales, trading, crypto y remesas, cuyo único rol es intermediar entre el usuario y proveedores externos (Coinbase, eToro, Wise, etc.).
+La plataforma debe estar optimizada para SEO, conversión y cumplimiento legal.
+NO vende productos, NO gestiona pagos, NO ofrece asesoría financiera.
+
+STACK TECNOLÓGICO OBLIGATORIO
+Frontend
+* React + Next.js
+* Renderizado SSR + SSG
+* Tailwind CSS
+* SEO server-side
+Backend
+* Python + FastAPI
+* API REST simple
+* Sin autenticación de usuarios
+Base de datos
+* PostgreSQL (o SQLite para MVP)
+Hosting sugerido
+* Frontend: Vercel / Netlify
+* Backend: Render / Railway
+
+ARQUITECTURA DE PÁGINAS (OBLIGATORIA)
+Crear las siguientes rutas:
+/
+ /category/[slug]
+ /product/[slug]
+ /comparison/[slug]
+ /guides/[slug]
+ /blog
+ /about
+ /privacy-policy
+ /disclaimer
+
+MODELO DE DATOS (CREAR TAL CUAL)
+Tabla: products
+Campos:
+* id
+* name
+* slug
+* category
+* subcategory
+* description_short
+* description_long
+* pros
+* cons
+* features (JSON)
+* rating
+* affiliate_url
+* program_name
+* country_available
+* risk_disclaimer
+* created_at
+* updated_at
+
+Tabla: categories
+* id
+* name
+* slug
+* parent_id
+
+Tabla: comparisons
+* id
+* title
+* slug
+* products_ids (array)
+* comparison_table (JSON)
+* verdict
+
+Tabla: articles
+* id
+* title
+* slug
+* content
+* article_type (guide / review / comparison)
+* seo_title
+* seo_description
+* author
+* created_at
+
+Tabla: affiliate_clicks
+* id
+* product_id
+* source_page
+* country
+* timestamp
+
+ENDPOINTS BACKEND (FASTAPI)
+GET /products
+GET /products/{slug}
+GET /categories
+GET /comparisons/{slug}
+GET /articles/{slug}
+POST /track-click
+El endpoint POST /track-click debe:
+1. Registrar el clic
+2. Redirigir al enlace afiliado
+
+COMPONENTES FRONTEND OBLIGATORIOS
+Crear componentes reutilizables:
+* HeroSection
+* ProductCard
+* ComparisonTable
+* AffiliateButton (con tracking)
+* TrustBadges
+* RiskDisclaimer
+* FAQSchema
+
+PLANTILLA MAESTRA DE PRODUCTO (ORDEN OBLIGATORIO)
+Cada página /product/[slug] debe contener, EN ESTE ORDEN:
+1. Título SEO optimizado
+2. Rating visual (estrellas)
+3. CTA principal sticky (“Visitar sitio oficial”)
+4. Resumen corto (beneficio principal)
+5. Lista de Pros
+6. Lista de Contras
+7. Tabla de características
+8. Sección “¿Para quién es ideal?”
+9. Comparación rápida (2–3 alternativas)
+10. Preguntas frecuentes (FAQ con schema)
+11. Disclaimer legal
+12. CTA final
+
+CONTENIDO INICIAL A CREAR (SEED DATA)
+Crear al menos estas páginas de producto:
+1. Coinbase
+o Categoría: Crypto Exchange
+o Program: Coinbase Affiliate
+o Disclaimer: “Cryptocurrency investments involve risk.”
+2. eToro
+o Categoría: Trading Platform
+o Program: eToro Partners
+o Disclaimer: “Trading involves risk of loss.”
+3. Wise
+o Categoría: Money Transfer
+o Program: Wise Partners
+o Disclaimer: “Exchange rates may vary.”
+Crear también:
+* 1 comparación: Coinbase vs eToro
+* 1 guía: “How to choose a crypto exchange in 2025”
+
+SEO TÉCNICO OBLIGATORIO
+* Meta title y description dinámicos
+* URLs limpias
+* Schema.org:
+o Product
+o Review
+o FAQ
+* Sitemap.xml automático
+* Robots.txt
+* Core Web Vitals optimizados
+
+TEXTO LEGAL OBLIGATORIO (COPIAR TAL CUAL)
+DISCLAIMER PAGE
+The information provided on this website is for educational and informational purposes only and does not constitute financial advice.
+We do not offer investment, legal, or tax advice.
+Always consult with a qualified professional before making financial decisions.
+
+PRIVACY POLICY (RESUMEN)
+This website may collect anonymous usage data for analytics purposes.
+Affiliate links may be used, and we may earn a commission at no extra cost to the user.
+
+CONDICIONES IMPORTANTES
+* No prometer ganancias
+* No usar lenguaje engañoso
+* Mostrar disclaimers visibles
+* Enlaces afiliados con tracking interno
+* Preparado para aprobación de Coinbase, eToro y Wise
+
+OBJETIVO FINAL
+La aplicación debe quedar 100% funcional, indexable por Google, lista para cargar contenido, y lista para aplicar a programas de afiliados financieros.
+
+FIN DEL PROMPT
+

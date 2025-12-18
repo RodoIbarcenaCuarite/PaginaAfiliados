@@ -1,0 +1,97 @@
+BLOQUE 1 — INSTRUCCIÓN GENERAL AL AGENTE (ARQUITECTURA)
+
+👉 PEGA ESTO PRIMERO
+
+Implemente un componente de Tabla de Comparación reutilizable y dinámico que se muestre en las páginas de categorías cuando haya dos o más productos.
+
+La Tabla de Comparación debe:
+- Ser optimizada para SEO (visualizada en el servidor o estáticamente)
+- Ser responsiva (con prioridad para dispositivos móviles)
+- Permitir la comparación entre plataformas financieras
+- Aceptar datos dinámicos basados ​​en el slug de la categoría
+
+La tabla debe aparecer:
+- Debajo del texto de introducción de la categoría
+- Encima de la lista de productos
+
+Categories that must use the ComparisonTable initially:
+- crypto-exchange (Coinbase, eToro)
+- trading-platform (eToro)
+- money-transfer (Wise)
+
+El componente debe ser fácilmente extensible para añadir más plataformas posteriormente.
+
+🔹 BLOQUE 2 — ESTRUCTURA EXACTA DE LA COMPARISON TABLE
+
+👉 PEGA ESTO TAL CUAL
+
+Las columnas de ComparisonTable deben ser fijas y estar ordenadas de la siguiente manera:
+
+1. Platform (logo + name)
+2. Type of Service
+3. Fees
+4. Exchange Rates / Spreads
+5. Speed
+6. Supported Countries
+7. Regulation & Security
+8. Ease of Use
+9. Best For
+10. Action (CTA button with affiliate link)
+
+Cada celda debe contener texto breve y legible (sin párrafos). Se pueden usar iconos para mejorar la legibilidad, pero el texto siempre debe estar presente.
+
+🔹 BLOQUE 3 — CONTENIDO EXACTO PARA COINBASE, ETORO Y WISE
+
+ESTE BLOQUE ES CRÍTICO — CÓPIALO EXACTO
+
+CATEGORY: CRYPTO EXCHANGE
+🔸 Coinbase
+Platform: Coinbase
+Type of Service: Cryptocurrency Exchange
+Fees: Medium (trading and transaction fees apply)
+Exchange Rates / Spreads: Market-based with spread
+Speed: Instant to 1 business day (depends on payment method)
+Supported Countries: 100+ countries
+Regulation & Security: Regulated, strong security standards
+Ease of Use: Very easy (beginner-friendly)
+Best For: Beginners buying and selling crypto safely
+Action: "Visit Coinbase"
+
+🔸 eToro
+Platform: eToro
+Type of Service: Crypto & Multi-Asset Trading Platform
+Fees: Low trading fees, spreads apply
+Exchange Rates / Spreads: Competitive spreads
+Speed: Instant execution
+Supported Countries: 100+ countries
+Regulation & Security: Regulated broker, strong compliance
+Ease of Use: Easy (social trading features)
+Best For: Users who want crypto + stocks + copy trading
+Action: "Visit eToro"
+
+CATEGORY: MONEY TRANSFER
+🔸 Wise
+Platform: Wise
+Type of Service: International Money Transfer
+Fees: Low and transparent
+Exchange Rates / Spreads: Real mid-market exchange rate
+Speed: Same day to 2 business days
+Supported Countries: 160+ countries
+Regulation & Security: Regulated financial institution
+Ease of Use: Very easy
+Best For: International transfers with low fees
+Action: "Visit Wise"
+
+🔹 BLOQUE 4 — TEXTO SEO OBLIGATORIO (ARRIBA DE LA TABLA)
+
+👉 PEGA ESTO EN CADA CATEGORY PAGE (ANTES DE LA TABLA)
+
+We compare financial platforms based on key factors such as fees, exchange rates, speed, regulation, ease of use, and overall value.
+
+Our comparisons are designed to help users choose the platform that best fits their needs. We may earn commissions through affiliate links, at no extra cost to you.
+
+🔹 BLOQUE 5 — DISCLAIMER LEGAL (ABAJO DE LA TABLA)
+
+👉 ESTE TEXTO ES OBLIGATORIO PARA AFILIADOS FINANCIEROS
+
+Disclaimer: The information provided is for comparison and educational purposes only and does not constitute financial advice. Fees, features, and availability may vary by country and are subject to change. Always verify details on the official provider’s website.
