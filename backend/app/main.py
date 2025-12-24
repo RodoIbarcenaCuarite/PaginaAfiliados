@@ -12,6 +12,10 @@ app = FastAPI(title="Affiliate Platform API")
 origins = [
     "http://localhost:3000",
     "http://localhost:8000",
+    "https://affiliatebrand.vercel.app",
+    "https://pagina-afiliados.onrender.com",
+    "https://paginaafiliados.onrender.com",
+    "*" # Allow all for now to ensure MVP works seamlessly across previews
 ]
 
 app.add_middleware(
